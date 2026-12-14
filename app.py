@@ -20,10 +20,10 @@ from flask import (
 )
 
 app = Flask(__name__)
-app.secret_key = "piyush@11"
+app.secret_key = "yashraj@11"
 app.config["MAX_ATTEMPTS"] = 3
 app.config["FILE_DELETION_TIME"] = 10  # Seconds
-app.config["ENCRYPTED_FOLDER"] = "encrypted"
+app.config["ENCRYPTED_FOLDER"] = "data"
 app.config["TEMPORARY_FOLDER"] = tempfile.gettempdir()
 
 
@@ -40,7 +40,7 @@ def get_local_ip():
     return ip_address
 
 
-BASE_URL = f"http://{get_local_ip()}:5000"
+BASE_URL = f"https://dknzvvlf-5000.inc1.devtunnels.ms"
 
 
 def generate_key():
